@@ -1,0 +1,5 @@
+
+### GET Request - Get all liked data (admin only)
+GET http://localhost:3001/getstudents
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjdXJyZW50X2lkIjoiNzk0YzNmN2QtNzhiOC00M2NkLWJiOTgtMzM0OTY3OWQyNDJlIiwicm9sZSI6ImFkbWluIiwidXNlcm5hbWUiOiJjZW8iLCJpYXQiOjE3NTc0MzE1NDUsImV4cCI6MTc1NzQzNTE0NX0.BZXDDvACXoF0KI-BwntfI9sEA7f92DZBGIRnZN1P0pY
+Content-Type: application/json
